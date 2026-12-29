@@ -1,0 +1,169 @@
+{
+  "load": {
+    "split": "load",
+    "target": "fault",
+    "classes": [
+      "normal",
+      "inner",
+      "ball",
+      "outer"
+    ],
+    "folds": {
+      "test on 0 hp": 1.0,
+      "test on 1 hp": 1.0,
+      "test on 2 hp": 1.0,
+      "test on 3 hp": 0.9948364888123924
+    },
+    "window_accuracy": 0.9986905281536447,
+    "macro_f1": 0.9989231851456754,
+    "recording_accuracy": 1.0,
+    "confusion_matrix": [
+      [
+        202,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        694,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        696,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        696
+      ]
+    ],
+    "n_windows": 2291,
+    "n_recordings": 40
+  },
+  "size": {
+    "split": "size",
+    "target": "fault",
+    "classes": [
+      "normal",
+      "inner",
+      "ball",
+      "outer"
+    ],
+    "folds": {
+      "test on size 0.007 faults": 1.0,
+      "test on size 0.014 faults": 0.383289124668435,
+      "test on size 0.021 faults": 0.4442970822281167
+    },
+    "window_accuracy": 0.6041200179131213,
+    "macro_f1": 0.6816920155153703,
+    "recording_accuracy": 0.5897435897435898,
+    "confusion_matrix": [
+      [
+        144,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        465,
+        232,
+        0
+      ],
+      [
+        1,
+        9,
+        508,
+        178
+      ],
+      [
+        2,
+        32,
+        430,
+        232
+      ]
+    ],
+    "n_windows": 2233,
+    "n_recordings": 39
+  },
+  "random": {
+    "split": "random",
+    "target": "fault",
+    "classes": [
+      "normal",
+      "inner",
+      "ball",
+      "outer"
+    ],
+    "folds": {
+      "fold 1": 1.0,
+      "fold 2": 1.0,
+      "fold 3": 1.0,
+      "fold 4": 1.0,
+      "fold 5": 1.0
+    },
+    "window_accuracy": 1.0,
+    "macro_f1": 1.0,
+    "recording_accuracy": 1.0,
+    "confusion_matrix": [
+      [
+        202,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        697,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        696,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        696
+      ]
+    ],
+    "n_windows": 2291,
+    "n_recordings": 40
+  },
+  "envelope_rule": {
+    "0.007": {
+      "inner": 1.0,
+      "ball": 0.1078,
+      "outer": 1.0,
+      "all types": 0.703
+    },
+    "0.014": {
+      "inner": 0.8276,
+      "ball": 0.694,
+      "outer": 0.2414,
+      "all types": 0.5876
+    },
+    "0.021": {
+      "inner": 1.0,
+      "ball": 0.069,
+      "outer": 1.0,
+      "all types": 0.6897
+    },
+    "all sizes": {
+      "inner": 0.9426,
+      "ball": 0.2902,
+      "outer": 0.7471,
+      "all types": 0.6601
+    }
+  }
+}
